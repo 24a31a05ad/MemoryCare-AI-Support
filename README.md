@@ -31,7 +31,7 @@ The current end-to-end demonstration focuses on a payment failure. Other support
 ## Current Demo Scenario
 
 - **Customer:** Bhavani
-- **Product:** MemoryCare Mobile App
+- **Product:** Memory care Mobile App
 - **Issue:** Payment failure
 - **Error code:** 4032
 - **Amount:** ₹499
